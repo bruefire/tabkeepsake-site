@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TabKeepsake — Crash-Proof Local Tab Vault &amp; Markdown Exporter</title>
+  <link rel="icon" type="image/png" href="./icon128.png" />
+  <meta name="description" content="100% local-first Chrome tab manager that never loses your tabs. Automatic crash snapshots, native Chrome Bookmark mirror, OneTab import, and Obsidian Markdown / CSV export." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --border: #1f2937;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 48px 24px 80px; }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 56px;
+    }
+    .brand { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { text-align: center; padding: 20px 0 48px; }
+    .pill {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--surface);
+      color: var(--amber); font-size: 12px; font-weight: 700; margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 46px); line-height: 1.15; margin: 0 0 16px;
+      letter-spacing: -0.03em;
+    }
+    .lead {
+      font-size: 17px; color: var(--muted); max-width: 640px; margin: 0 auto 28px;
+    }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 9px;
+      font-weight: 700; font-size: 14.5px; text-decoration: none;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px; margin: 40px 0 56px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .pricing {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px; margin: 32px 0 64px;
+    }
+    .price-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 24px;
+    }
+    .price-card.featured { border-color: var(--accent); }
+    .price { font-size: 32px; font-weight: 800; margin: 8px 0 14px; }
+    .price span { font-size: 14px; font-weight: 500; color: var(--muted); }
+    ul { padding-left: 18px; color: var(--muted); font-size: 14px; }
+    li { margin-bottom: 6px; }
+    section.legal {
+      border-top: 1px solid var(--border); padding-top: 40px; margin-top: 40px;
+    }
+    section.legal h2 { margin-top: 0; font-size: 22px; }
+    section.legal p, section.legal li { color: var(--muted); font-size: 14px; }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="brand">TabKeepsake</div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="pill">100% Local-First · No Subscription · Zero Tracking</div>
+      <h1>Never lose your browser tabs again.</h1>
+      <p class="lead">
+        A fast, crash-proof alternative to OneTab. Automatic background snapshots, native Chrome Bookmark mirror backups, and clean exports for Obsidian, Markdown, CSV, and LLMs.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Install on Chrome Web Store</a>
+        <a class="btn btn-secondary" href="https://buy.polar.sh/polar_cl_qlZwHHL4N5ov5tTceqDRXMMWE2BLJRleIhMzN3CMvbn" target="_blank" rel="noopener noreferrer">Get Pro ($14 One-Time)</a>
+      </div>
+    </div>
+
+    <div id="features" class="grid">
+      <div class="card">
+        <h3>Automatic Crash Snapshots</h3>
+        <p>Quietly snapshots all open tabs every 15 minutes in the background. Recover your work even after a sudden browser crash or OS restart.</p>
+      </div>
+      <div class="card">
+        <h3>Native Bookmark Mirror</h3>
+        <p>Mirror saved sessions into Chrome's native Bookmarks folder so your links survive even if the extension is uninstalled.</p>
+      </div>
+      <div class="card">
+        <h3>Obsidian &amp; LLM Ready</h3>
+        <p>Export clean YAML-frontmatter Markdown, domain-grouped lists, Excel-safe CSV, or prompt-ready LLM research context.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Tab Protection</h3>
+        <p>Automatically skips pinned tabs and audio-playing tabs (YouTube, Spotify, calls) when stashing a window.</p>
+      </div>
+      <div class="card">
+        <h3>Memory-Safe Lazy Restore</h3>
+        <p>Reopen 50+ research tabs without freezing your browser. Tabs stay unloaded until you actually click them.</p>
+      </div>
+      <div class="card">
+        <h3>1-Click OneTab Migration</h3>
+        <p>Paste your OneTab export text or upload Session Buddy JSON to migrate your existing library in seconds.</p>
+      </div>
+    </div>
+
+    <h2 id="pricing">Simple Pricing — Pay Once, Own Forever</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Free</h3>
+        <div class="price">$0 <span>forever</span></div>
+        <ul>
+          <li>Unlimited manual tab stashing &amp; full-text search</li>
+          <li>Smart pinned &amp; audio tab protection</li>
+          <li>Memory-safe lazy restore</li>
+          <li>30-day recoverable Trash</li>
+          <li>Last 5 automatic crash snapshots</li>
+          <li>OneTab &amp; Session Buddy import</li>
+          <li>Single-session Markdown copy</li>
+        </ul>
+      </div>
+      <div class="price-card featured">
+        <h3>TabKeepsake Pro</h3>
+        <div class="price">$14 <span>one-time · no subscription</span></div>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Automatic Chrome Bookmark Mirror backup</li>
+          <li>Bulk export entire vault (Obsidian MD, CSV, JSON, LLM)</li>
+          <li>Up to 100 automatic crash snapshots</li>
+          <li>One-click global duplicate URL cleanup</li>
+          <li>Lifetime updates for v1.x</li>
+        </ul>
+        <div style="margin-top: 18px;">
+          <a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_qlZwHHL4N5ov5tTceqDRXMMWE2BLJRleIhMzN3CMvbn" target="_blank" rel="noopener noreferrer">Buy Pro License ($14) ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="privacy" class="legal">
+      <h2>Privacy Policy</h2>
+      <p><strong>Last updated:</strong> December 27, 2026</p>
+      <p>
+        TabKeepsake stores all saved sessions, URLs, titles, notes, tags, crash snapshots, and settings exclusively on your local device via Chrome's <code>chrome.storage.local</code> API.
+      </p>
+      <ul>
+        <li>No user account is required.</li>
+        <li>No browsing history, tab URLs, or personal content is ever sent to our servers.</li>
+        <li>No analytics, advertising, or third-party tracking SDKs are included.</li>
+        <li>If you enable the optional Chrome Bookmark Auto-Mirror, sessions are written only to your browser's local bookmark folder.</li>
+        <li>If you activate a Pro license key, only the license key and a generic browser label are verified directly with Polar.sh's public License Keys API.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>© 2026 QuietTools — TabKeepsake. Built as a quiet, local-first utility.</span>
+      <span>Support: <a href="https://github.com/bruefire/tabkeepsake-site/issues" style="color: var(--muted);" target="_blank" rel="noopener noreferrer">GitHub Issues</a></span>
+    </footer>
+  </div>
+</body>
+</html>
